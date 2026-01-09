@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - Karmand Industrial</title>
+    <link rel="icon" href="logo.png" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="logo"><img src="logo karmand.png" alt="Karmand Industrial" class="logo-img"></a>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" >Beranda</a></li>
+                <li class="dropdown-menu">
+                    <a href="#" class="dropdown-toggle">Katalog Produk</a>
+                    <ul class="dropdown">
+                        <li><a href="produk-cold-galvanize.html">Cold Galvanize & Coating</a></li>
+                        <li><a href="produk-chemical-maintenance.html">Chemical Maintenance</a></li>
+                        <li><a href="produk-water-treatment.html">Chemical Water Treatment</a></li>
+                        <li><a href="produk-fabrikasi-frp.html">Fabrikasi FRP & Rubber Lining</a></li>
+                        <li><a href="produk-chemical-auxiliaries.html">Chemical Auxiliaries</a></li>
+                    </ul>
+                </li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="blogs.html" class="active">Blogs</a></li>
+                <li><a href="karir.html">Karir</a></li>
+                <li><a href="kontak.html">Hubungi Kami</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Blogs Section -->
+    <section class="blogs-page page-section">
+        <div class="section-container">
+            <h2 class="section-title">Blog & Artikel</h2>
+            <p class="section-subtitle">Wawasan dan Pengetahuan Industri Kimia</p>
+            
+            <div class="blog-intro">
+                <p>Dapatkan informasi terbaru, tips praktis, dan wawasan mendalam tentang industri kimia, teknologi coating, water treatment, dan berbagai topik terkait solusi industrial.</p>
+            </div>
+
+            <!-- Blog Categories Filter -->
+            <div class="blog-categories">
+                <button class="category-btn active" data-category="all">Semua Artikel</button>
+                <button class="category-btn" data-category="coating">Coating & Corrosion</button>
+                <button class="category-btn" data-category="water-treatment">Water Treatment</button>
+                <button class="category-btn" data-category="maintenance">Maintenance</button>
+                <button class="category-btn" data-category="industry-news">Industry News</button>
+            </div>
+
+            <!-- Blog Grid -->
+            <div class="blogs-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card" data-category="coating">
+                    <div class="blog-image">
+                        <div class="blog-date">15 Des 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Coating & Corrosion</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3>Memilih Cold Galvanizing yang Tepat untuk Proyek Anda</h3>
+                        <p>Panduan lengkap dalam memilih produk cold galvanizing yang sesuai dengan kebutuhan aplikasi industri Anda. Pelajari perbedaan zinc content, aplikasi method, dan tips pemilihan coating yang optimal.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card" data-category="water-treatment">
+                    <div class="blog-image">
+                        <div class="blog-date">10 Des 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Water Treatment</span>
+                            <span class="blog-read-time">7 min read</span>
+                        </div>
+                        <h3>Optimasi Cooling Tower Performance dengan Chemical Treatment</h3>
+                        <p>Strategi efektif untuk meningkatkan efisiensi cooling tower melalui program chemical treatment yang tepat. Cara mengurangi scale, korosi, dan pertumbuhan mikroba untuk performa maksimal.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card" data-category="maintenance">
+                    <div class="blog-image">
+                        <div class="blog-date">05 Des 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Maintenance</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3>Best Practice Preventive Maintenance untuk Industrial Equipment</h3>
+                        <p>Tips dan trik dalam melakukan preventive maintenance yang efektif menggunakan chemical maintenance products. Perpanjang umur equipment dan hindari downtime yang mahal.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card" data-category="coating">
+                    <div class="blog-image">
+                        <div class="blog-date">01 Des 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Coating & Corrosion</span>
+                            <span class="blog-read-time">8 min read</span>
+                        </div>
+                        <h3>Epoxy Coating vs Polyurethane: Mana yang Lebih Baik?</h3>
+                        <p>Analisis mendalam tentang perbedaan, kelebihan, dan kekurangan dari epoxy coating dan polyurethane coating. Panduan memilih coating system yang tepat untuk aplikasi spesifik Anda.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card" data-category="water-treatment">
+                    <div class="blog-image">
+                        <div class="blog-date">28 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Water Treatment</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3>Mengatasi Scale Problem di Boiler System</h3>
+                        <p>Solusi praktis untuk menangani masalah scale di boiler system. Memahami penyebab scale formation dan cara efektif mengatasinya dengan chemical treatment yang tepat.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card" data-category="industry-news">
+                    <div class="blog-image">
+                        <div class="blog-date">25 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Industry News</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3>Tren Industri Kimia Indonesia 2026</h3>
+                        <p>Outlook industri kimia Indonesia untuk tahun 2026. Analisis pertumbuhan sektor, regulasi terbaru, dan peluang pengembangan bisnis di industri kimia dalam negeri.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 7 -->
+                <article class="blog-card" data-category="coating">
+                    <div class="blog-image">
+                        <div class="blog-date">20 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Coating & Corrosion</span>
+                            <span class="blog-read-time">7 min read</span>
+                        </div>
+                        <h3>Surface Preparation: Kunci Sukses Coating Application</h3>
+                        <p>Pentingnya surface preparation yang proper dalam aplikasi coating. Teknik-teknik persiapan permukaan yang benar untuk hasil coating yang optimal dan tahan lama.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 8 -->
+                <article class="blog-card" data-category="maintenance">
+                    <div class="blog-image">
+                        <div class="blog-date">15 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Maintenance</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3>Rust Prevention Strategies untuk Industrial Assets</h3>
+                        <p>Strategi komprehensif dalam mencegah karat dan korosi pada aset industrial. Kombinasi protective coating, inhibitor, dan maintenance practice yang efektif.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 9 -->
+                <article class="blog-card" data-category="water-treatment">
+                    <div class="blog-image">
+                        <div class="blog-date">10 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Water Treatment</span>
+                            <span class="blog-read-time">8 min read</span>
+                        </div>
+                        <h3>RO Membrane Care: Tips Memperpanjang Umur Membran</h3>
+                        <p>Panduan lengkap perawatan membran RO untuk menjaga performa optimal dan memperpanjang lifetime. Chemical treatment, cleaning procedure, dan best practices untuk RO system.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 10 -->
+                <article class="blog-card" data-category="industry-news">
+                    <div class="blog-image">
+                        <div class="blog-date">05 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Industry News</span>
+                            <span class="blog-read-time">5 min read</span>
+                        </div>
+                        <h3>Sustainability dalam Industri Coating dan Kimia</h3>
+                        <p>Bagaimana industri coating dan kimia bergerak menuju sustainability. Inovasi produk ramah lingkungan, regulasi environmental, dan komitmen terhadap green chemistry.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 11 -->
+                <article class="blog-card" data-category="coating">
+                    <div class="blog-image">
+                        <div class="blog-date">01 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Coating & Corrosion</span>
+                            <span class="blog-read-time">7 min read</span>
+                        </div>
+                        <h3>Heat Resistant Coating untuk High Temperature Applications</h3>
+                        <p>Memahami teknologi heat resistant coating dan aplikasinya. Jenis-jenis high temperature coating, temperature rating, dan cara memilih produk yang tepat untuk aplikasi thermal.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 12 -->
+                <article class="blog-card" data-category="maintenance">
+                    <div class="blog-image">
+                        <div class="blog-date">28 Okt 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span class="blog-category">Maintenance</span>
+                            <span class="blog-read-time">6 min read</span>
+                        </div>
+                        <h3>Industrial Cleaning: Memilih Degreaser yang Tepat</h3>
+                        <p>Panduan memilih industrial degreaser yang sesuai dengan jenis kontaminan dan material yang akan dibersihkan. Safety considerations dan best practice dalam industrial cleaning.</p>
+                        <a href="#" class="read-more">Baca Selengkapnya →</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Newsletter Subscription -->
+            <div class="newsletter-section">
+                <h3>Berlangganan Newsletter Kami</h3>
+                <p>Dapatkan artikel terbaru, tips industri, dan update produk langsung ke email Anda</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Masukkan email Anda" required>
+                    <button type="submit" class="cta-button">Berlangganan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">Karmand<span> Industrial</span></div>
+                    <p class="footer-description">Solusi kimia inovatif untuk masa depan industri Anda. Kami berkomitmen memberikan produk berkualitas tinggi dan layanan profesional.</p>
+                    <div class="footer-contact">
+                        <p><strong>Email:</strong> karmandandalan.com</p>
+                        <p><strong>Telepon:</strong> +62 813-5346-8612</p>
+                        <p><strong>Alamat:</strong> Jl. Jemursari II No.8, Jemur Wonosari, Kec. Wonocolo, Surabaya, Jawa Timur 60237</p>
+                    </div>
+                </div>
+                
+                <div class="footer-map">
+                    <h4>Lokasi Kami</h4>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.298770611649!2d112.7452629!3d-7.3202979!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7fb00acfb4ce1%3A0x9047767f9cfb265d!2sPT%20Karmand%20Mitra%20Andalan!5e0!3m2!1sid!2sid!4v1767950973684!5m2!1sid!2sid" 
+                            width="100%" 
+                            height="250" 
+                            style="border:0; border-radius: 10px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-text">© 2026 Karmand Industrial. All rights reserved.</div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="LinkedIn">LI</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
